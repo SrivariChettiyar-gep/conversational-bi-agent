@@ -1,0 +1,11 @@
+.env
+*.duckdb
+*.duckdb.wal
+backend/data/
+node_modules/
+__pycache__/
+dist/
+.venv/
+.ruff_cache/
+*.pyc
+.DS_Store
